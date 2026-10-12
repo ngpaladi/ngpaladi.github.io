@@ -52,6 +52,19 @@ entries:
       CritLab is a locally-run web application that interfaces with intervals.icu to provide a platform for users to 
       analyze and visualize their cycling race data, built on JavaScript and WebAssembly. It allows users to  
       generate detailed insights into their performance.
+  
+  - title: "CrossLab"
+    link: "https://www.noahpaladino.com/CrossLab/"
+    extra_links:
+      - url: "https://www.noahpaladino.com/CrossLab/"
+        label: Try It
+      - url: "https://github.com/ngpaladi/CrossLab"
+        label: Source
+    description: >-
+      CrossLab is a sister application to CritLab designed for cyclocross. It adds more cyclocross-specific details that 
+      help users determine what course features are costing them the most time (like mounts and dismounts at stairs and barriers)
+      and where they are expending their energy. It uses the same locally-run architecture and shares 
+      intervals.icu authentication details with CritLab for continuity.
 
 # Add more entries in the same shape as data/research.yaml and data/service.yaml.
 # The section is hidden on the homepage until at least one entry exists.
