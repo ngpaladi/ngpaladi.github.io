@@ -1,7 +1,7 @@
 ---
 title: "TOREAL: Toronto to Cobourg to Kingston"
 date: 2026-12-26T19:00:00+05:30
-description: "Days 1&2 of bike touring from Toronto to Montreal, with beautiful views, "
+description: "Days 1&2 of bike touring from Toronto to Montreal, with beautiful views and long detours."
 math: true
 url: /blog/toreal/part1.html
 ---
