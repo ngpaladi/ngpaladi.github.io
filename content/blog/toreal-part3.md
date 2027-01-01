@@ -38,5 +38,5 @@ Some lessons learned:
 
  - Check your bike fit before a long trip! Things may have changed/slipped, and trying to diagnose issues in the middle of a trip to make a fix might worsen the situation.
  - Don't try new multi-tools on trips, and always bring a spare, or you will inevitably break your only one. I snapped my tire lever/ratchet combination trying to remove my thru axle while getting on the train, and was very happy I had brought a spare.
- - Hydration is key, make sure you have a plan and get in plenty of electrolytes. A hydration bladder is a great idea nand would have helped us consume more liquids, though likely would have been a pain to clean.
- - Try not to push the milage every day, it's much more enjoyable if you can stop and smell the roses and visit the cute little towns you discover. We really wish we got to spend more time in Port Hope and Swanton.
+ - Hydration is key; make sure you have a plan and get in plenty of electrolytes. A hydration bladder is a great idea and would have helped us consume more liquids (though likely would have been a pain to clean).
+ - Try not to push the milage every day; it's much more enjoyable if you can stop and smell the roses and visit the cute little towns you discover. We really wish we got to spend more time in Port Hope and Swanton.
